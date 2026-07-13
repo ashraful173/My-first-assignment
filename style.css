@@ -142,4 +142,109 @@ a{text-decoration: none;
 
 
 }
+/* Secure your Spot */ 
+.pricing-subtitle {
+    text-align: center;
+    color: #6b7280;
+    margin-top: -36px;
+    margin-bottom: 48px;
+    font-size: 1rem;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: stretch;
+    margin-bottom: 90px;
+}
+
+.price-card {
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 40px 32px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Highlight Featured Strategy Rulesets */
+.price-card.featured {
+    background-color: #0b1528;
+    color: #ffffff;
+    border: 2px solid #2563eb;
+    transform: scale(1.03);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+
+.price-tier {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #4b5563;
+    margin-bottom: 12px;
+}
+
+.featured .price-tier {
+    color: #3b82f6;
+}
+
+.price-amount {
+    font-size: 2.75rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+    letter-spacing: -1px;
+}
+
+.price-period {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 32px;
+}
+
+.featured .price-period {
+    color: #9ca3af;
+}
+
+.price-features {
+    list-style: none;
+    margin-bottom: 40px;
+    flex-grow: 1;
+}
+
+.price-features li {
+    font-size: 0.9rem;
+    margin-bottom: 14px;
+    position: relative;
+    padding-left: 24px;
+    color: #4b5563;
+}
+
+.featured .price-features li {
+    color: #d1d5db;
+}
+
+.price-features li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.featured .price-features li::before {
+    color: #3b82f6;
+}
+
+.featured .btn-outline {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+}
+
+.featured .btn-outline:hover {
+    background-color: #1d4ed8;
+}
+
 
