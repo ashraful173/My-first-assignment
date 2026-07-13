@@ -167,8 +167,8 @@ a{text-decoration: none;
     display: flex;
     flex-direction: column;
 }
+/* AI callenged part */
 
-/* Highlight Featured Strategy Rulesets */
 .price-card.featured {
     background-color: #0b1528;
     color: #ffffff;
@@ -247,4 +247,87 @@ a{text-decoration: none;
     background-color: #1d4ed8;
 }
 
+
+faq-section {
+    background-color: #f9fafb;
+    padding: 60px 0 90px 0;
+    border-top: 1px solid #e5e7eb;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    padding: 20px 24px;
+}
+
+.faq-question {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-answer {
+    font-size: 0.95rem;
+    color: #4b5563;
+}
+
+
+/* footer section */
+footer {
+    background-color: #111827;
+    color: #ffffff;
+    padding: 20px  10px ;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.footer-logo {
+    font-weight: 800;
+    font-size: 1.5rem;
+    letter-spacing: -0.5px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-socials a {
+    color: #9ca3af;
+    font-size: 1.3rem;
+    transition: color 0.2s;
+}
+
+.footer-socials a:hover {
+    color: #ffffff;
+}
+
+.footer-divider {
+    border: 0;
+    height: 1px;
+    background: #374151;
+    margin-bottom: 30px;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 0.875rem;
+    color: #9ca3af;
+}
 
